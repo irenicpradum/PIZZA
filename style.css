@@ -1,0 +1,42 @@
+/* best atmosphre */
+.Best-atmosphere{
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url('/images/bg-3.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 500px;
+  display: flex;
+  align-items: center;
+
+}
+
+
+/* best atmosphre */
+.salads-drinks{
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url('/images/bg-4.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 500px;
+  display: flex;
+  align-items: center;
+
+}
+/* footer */
+
+.custom-link {
+  color: #ffffff; /* Normal text color */
+}
+
+.custom-link:hover {
+  color: #f6170b; /* Hover par red ho jayega */
+}
+
+
+/*     ABOUT PAGE CSS */
+.ABOUT-A-LINK-LI a{
+       color: rgb(255, 255, 255);
+}
+.ABOUT-A-LINK-LI a:hover{
+       color: rgb(253, 150, 7);
+}
